@@ -11,3 +11,8 @@ to becoming a Data Engineer.
 - Apache Spark
 - PySpark
 - Databricks
+
+## Git Branching Practice
+
+This section was added using a separate Git branch.
+Learning how to create, modify, commit and push branches.
