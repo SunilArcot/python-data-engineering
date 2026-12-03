@@ -16,3 +16,8 @@ to becoming a Data Engineer.
 
 This section was added using a separate Git branch.
 Learning how to create, modify, commit and push branches.
+
+## My Second Branch Practice
+
+This change was created using a new feature branch.
+Practising Git operations using VS Code.
