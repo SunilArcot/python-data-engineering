@@ -21,3 +21,8 @@ Learning how to create, modify, commit and push branches.
 
 This change was created using a new feature branch.
 Practising Git operations using VS Code.
+
+## My Third Branch Practice
+
+Hope this is not merged into the main and the branch is retained as it is.
+Believe I know what I am going to do now
